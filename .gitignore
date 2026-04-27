@@ -1,0 +1,18 @@
+# Visual Studio folders
+.vs/
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+
+# User-specific files
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Solution / IntelliSense cache
+*.cache
+*.ipch
