@@ -16,3 +16,7 @@ x86/
 # Solution / IntelliSense cache
 *.cache
 *.ipch
+
+*.slnx
+*.vcxproj
+*.vcxproj.filters
